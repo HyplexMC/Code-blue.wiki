@@ -1,0 +1,1 @@
+Is someone cheating/hacking or are they not following the Server Rules? Help out the Staff if you see someone not doing what they are supposed to be doing and report them. To report a player type in chat “/report <player> <reason>”. If you successfully report a player to the Hyplex MC staff team you will be rewarded a Diamond Block.
