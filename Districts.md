@@ -4,7 +4,7 @@ After reaching 24 hours (1,440 minutes) of playtime, you’ll automatically rece
 To check your progress on achieving the Member rank, simply type “/rankup”. This command will show you your playtime in minutes against how much playtime you need to receive the Member rank.
 
 You don't have to build in a district if you don't want to, districts were created to have similar style builds in one area and to create small communities helping each other out. If you choose to build in a district, you must build in the theme of that district. For example, if you want to build in the desert of the egyptian district, you must build in the egyptian style.
-List of Districts:
+**List of Districts:**
 Egyptian
 Sci-fi/fantasy
 Industrial
