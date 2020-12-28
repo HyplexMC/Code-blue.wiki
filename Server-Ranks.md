@@ -1,1 +1,0 @@
-Server Ranks are custom player Ranks that you can obtain by purchasing with Pixels. Each Rank is more difficult to get but each one offers better Perks then the last. You may only buy the Ranks in order from Member+ all the way to Veteran+. You cannot skip a rank and jump to for say Trusted to Master Rank.
