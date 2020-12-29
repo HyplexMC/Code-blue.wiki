@@ -6,7 +6,7 @@ Once you spawn into the server lobby and click on the Hyplex Havoc NPC it will d
 Hyplex Havoc is a combination of Survival and PvP combat. You will need to traverse the wilderness to collect resources and items which you can take with you to your island and craft the mightiest of weapons or items.
 You can then take your Weapons and items and head back to spawn and enter the first Arena. 
 
-If you complete an Arena and survive all stages in that Arena you will earn (?tokens?), if you loose all three lives and don't complete the Arena you get NOTHING...  
+If you complete an Arena and survive all stages in that Arena you will earn (?tokens?), as well as unlock the next arena. If you loose all three lives and don't complete the Arena you get NOTHING...  
 
 To unlock the next Arena you MUST complete the Arena prior to it, each Arena will progressively get harder but you get more (?tokens?) then the last.
 Located in spawn you can find a few stations, for example the Shady Merchant is where you can go to craft items / consumables / weapons / armor and more. 
