@@ -14,7 +14,7 @@ Located in spawn you can find different stations, some are for crafting like the
 
 ***
 
-At the end of each month the top 2 (players) with the most (?tokens?) will go head to head in a fight to rightfully claim the top. The winner will be rewarded with exclusive perks and a special "The King" rank and have a custom nametag above their player head, as well as be displayed on The Throne at spawn for the entire month. once the month nears its end a new King will be chosen.
+At the end of each month the top 2 (players) with the most (?tokens?) will go head to head in a fight to rightfully claim the top. The winner will be rewarded with exclusive perks and a special "The King" rank and have a custom nametag above their player head, as well as be displayed on The Throne at spawn for the entire month, once the month nears its end a new King will be chosen.
 
  
 
